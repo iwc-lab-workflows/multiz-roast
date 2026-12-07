@@ -1,0 +1,152 @@
+{
+    "@context": [
+        "https://w3id.org/ro/crate/1.1/context",
+        {
+            "GithubService": "https://w3id.org/ro/terms/test#GithubService",
+            "JenkinsService": "https://w3id.org/ro/terms/test#JenkinsService",
+            "PlanemoEngine": "https://w3id.org/ro/terms/test#PlanemoEngine",
+            "TestDefinition": "https://w3id.org/ro/terms/test#TestDefinition",
+            "TestInstance": "https://w3id.org/ro/terms/test#TestInstance",
+            "TestService": "https://w3id.org/ro/terms/test#TestService",
+            "TestSuite": "https://w3id.org/ro/terms/test#TestSuite",
+            "TravisService": "https://w3id.org/ro/terms/test#TravisService",
+            "definition": "https://w3id.org/ro/terms/test#definition",
+            "engineVersion": "https://w3id.org/ro/terms/test#engineVersion",
+            "instance": "https://w3id.org/ro/terms/test#instance",
+            "resource": "https://w3id.org/ro/terms/test#resource",
+            "runsOn": "https://w3id.org/ro/terms/test#runsOn"
+        }
+    ],
+    "@graph": [
+        {
+            "@id": "./",
+            "@type": "Dataset",
+            "datePublished": "2026-12-07T19:12:32.113809",
+            "hasPart": [
+                {
+                    "@id": "multiz-roast.gxwf.yml"
+                },
+                {
+                    "@id": "README.md"
+                },
+                {
+                    "@id": "multiz-roast.gxwf-tests.yml"
+                }
+            ],
+            "isBasedOn": "https://github.com/iwc-lab-workflows/multiz-roast",
+            "license": "MIT",
+            "mainEntity": {
+                "@id": "multiz-roast.gxwf.yml"
+            },
+            "mentions": [
+                {
+                    "@id": "#test_main_1"
+                }
+            ],
+            "name": "multiz-roast/main"
+        },
+        {
+            "@id": "ro-crate-metadata.json",
+            "@type": "CreativeWork",
+            "about": {
+                "@id": "./"
+            },
+            "conformsTo": {
+                "@id": "https://w3id.org/ro/crate/1.1"
+            }
+        },
+        {
+            "@id": "multiz-roast.gxwf.yml",
+            "@type": [
+                "File",
+                "SoftwareSourceCode",
+                "ComputationalWorkflow"
+            ],
+            "creator": [
+                {
+                    "@id": "https://orcid.org/0009-0006-5949-0958"
+                }
+            ],
+            "name": "multiz-roast/main",
+            "programmingLanguage": {
+                "@id": "#galaxy"
+            },
+            "url": "https://github.com/iwc-lab-workflows/multiz-roast",
+            "version": "0.1"
+        },
+        {
+            "@id": "#galaxy",
+            "@type": "ComputerLanguage",
+            "identifier": {
+                "@id": "https://galaxyproject.org/"
+            },
+            "name": "Galaxy",
+            "url": {
+                "@id": "https://galaxyproject.org/"
+            },
+            "version": "v19_09"
+        },
+        {
+            "@id": "https://orcid.org/0009-0006-5949-0958",
+            "@type": "Person",
+            "name": "Richard Burhans"
+        },
+        {
+            "@id": "README.md",
+            "@type": "File"
+        },
+        {
+            "@id": "#test_main_1",
+            "@type": "TestSuite",
+            "definition": {
+                "@id": "multiz-roast.gxwf-tests.yml"
+            },
+            "instance": [
+                {
+                    "@id": "#test_main_1_1"
+                }
+            ],
+            "mainEntity": {
+                "@id": "multiz-roast.gxwf.yml"
+            },
+            "name": "test_main_1"
+        },
+        {
+            "@id": "#test_main_1_1",
+            "@type": "TestInstance",
+            "name": "test_main_1_1",
+            "resource": "repos/iwc-lab-workflows/multiz-roast/actions/workflows/wftest.yml",
+            "runsOn": {
+                "@id": "https://w3id.org/ro/terms/test#GithubService"
+            },
+            "url": "https://api.github.com"
+        },
+        {
+            "@id": "https://w3id.org/ro/terms/test#GithubService",
+            "@type": "TestService",
+            "name": "Github Actions",
+            "url": {
+                "@id": "https://github.com"
+            }
+        },
+        {
+            "@id": "multiz-roast.gxwf-tests.yml",
+            "@type": [
+                "File",
+                "TestDefinition"
+            ],
+            "conformsTo": {
+                "@id": "https://w3id.org/ro/terms/test#PlanemoEngine"
+            },
+            "engineVersion": ">=0.75.48"
+        },
+        {
+            "@id": "https://w3id.org/ro/terms/test#PlanemoEngine",
+            "@type": "SoftwareApplication",
+            "name": "Planemo",
+            "url": {
+                "@id": "https://github.com/galaxyproject/planemo"
+            }
+        }
+    ]
+}
